@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feel Your Heart</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="shortcut icon" href="img/heart-rate.png" type="image/png">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <img src="img/Believe.png" class="logo">
+            <ul>
+                <li><a href="#">I</a></li>
+                <li><a href="#">Love</a></li>
+                <li><a href="#">U</a></li>
+                <li><a href="#">Naw</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="content">
+        <div class="left-col">
+            <h1>Song<br>For<br>You<br>Ko Gyi</h1>
+        </div>
+        <div class="right-col">
+            <a>Click Here To Listen</a>
+            <img src="img/play-button.png" id="icon">
+        </div>
+    </div>
+    <audio id="mySong">
+        <source src="img/always you.mp3" type="audio/mp3">
+    </audio>
+<script>
+    var mySong=document.getElementById("mySong");
+    var icon= document.getElementById("icon");
+    icon.onclick = function(){
+        if(mySong.paused){
+            mySong.play();
+            icon.src="img/pause-button.png"
+        }
+        else{
+            mySong.pause();
+            icon.src="img/play-button.png"
+        }
+    }
+</script>
+</body>
+</html>
